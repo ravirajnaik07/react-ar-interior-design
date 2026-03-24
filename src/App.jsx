@@ -1,6 +1,7 @@
-import Login from './pages/Login';
+import LoginPage from "./pages/LoginPage";
 
 function App() {
-  return <Login />; // Or route-based
+  return <LoginPage />;
 }
-export default App;
+
+export default App; 
